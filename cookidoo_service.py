@@ -230,6 +230,54 @@ def parse_scalable_servings(html: str) -> list[int]:
     return sorted(sizes)
 
 
+# Fields Cookidoo accepts together in one custom-recipe PATCH: one group per section of its
+# web editor. A PATCH with fields from two groups gets a 400 ("Sorry, a problem has
+# occurred."), so the full payload cookidoo-api builds has to be split.
+# Found by glennbech: https://github.com/alexandrepa/mcp-cookidoo/pull/16
+PATCH_SECTIONS = (
+    ("name",),
+    ("tools",),
+    ("yield", "prepTime", "cookTime", "totalTime"),
+    ("ingredients",),  # before instructions, which refer to them
+    ("instructions",),
+    ("hints",),
+    ("image", "isImageOwnedByUser"),
+    ("workStatus",),
+    ("recipeMetadata",),
+)
+
+
+def patch_parts(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    """Split a custom-recipe payload into PATCHes Cookidoo accepts. Unknown fields go alone."""
+    known = {field for section in PATCH_SECTIONS for field in section}
+    sections = [*PATCH_SECTIONS, *((field,) for field in payload if field not in known)]
+    parts = [{f: payload[f] for f in section if f in payload} for section in sections]
+    # cookidoo-api sends image=None for "no change", so there is nothing to save
+    return [part for part in parts if part and not ("image" in part and part["image"] is None)]
+
+
+# Seconds between tries of the first PATCH. Cookidoo answers 400 for a second or two after a
+# recipe is created or copied, until it can be edited (measured 2026-12-23).
+NEW_RECIPE_DELAYS = (1, 2, 4)
+
+
+class SectionedCookidoo(Cookidoo):
+    """Cookidoo client that saves a custom recipe one editor section at a time."""
+
+    async def _patch_custom_recipe(self, recipe_id: str, payload: Any, operation: str) -> None:
+        delays = list(NEW_RECIPE_DELAYS)
+        for part in patch_parts(payload):
+            while True:
+                try:
+                    await super()._patch_custom_recipe(recipe_id, cast(Any, part), operation)
+                    break
+                except CookidooRequestException as error:
+                    if getattr(error.__cause__, "status", None) != 400 or not delays:
+                        raise
+                    await asyncio.sleep(delays.pop(0))
+            delays = []  # one part was accepted, so a later 400 is about the content
+
+
 class CookidooService:
     """Service class for managing Cookidoo API interactions."""
 
@@ -271,7 +319,7 @@ class CookidooService:
 
         session = new_session()
         try:
-            client = Cookidoo(
+            client = SectionedCookidoo(
                 session=session,
                 cfg=CookidooConfig(
                     email=self.settings.email,

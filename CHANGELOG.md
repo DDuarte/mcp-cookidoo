@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Fixed
+- `upload_custom_recipe` and `update_custom_recipe` failed with "Update custom recipe failed due
+  to request exception", and creating left an empty recipe behind. Cookidoo now refuses a save
+  that mixes sections of its editor, so recipes are saved one section at a time. It also refuses
+  edits for a second or two after a recipe is created, so the first save is tried again
+
 ## [2.3.1] - 2026-12-05
 
 ### Fixed

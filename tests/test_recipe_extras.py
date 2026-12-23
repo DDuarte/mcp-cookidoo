@@ -318,7 +318,7 @@ async def test_cookidoo_session_keeps_tls_verification(monkeypatch):
 
     client = MagicMock(login=AsyncMock())
     monkeypatch.setattr(cookidoo_service, "ClientSession", RecordingSession)
-    monkeypatch.setattr(cookidoo_service, "Cookidoo", lambda **kw: client)
+    monkeypatch.setattr(cookidoo_service, "SectionedCookidoo", lambda **kw: client)
     monkeypatch.setattr(
         cookidoo_service, "get_localization_options", AsyncMock(return_value=[MagicMock()])
     )

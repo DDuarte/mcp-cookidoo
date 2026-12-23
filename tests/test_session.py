@@ -58,7 +58,7 @@ class Client:
 def svc(monkeypatch):
     Session.created, Client.logins, Client.fail, Client.refresh_refused = [], 0, None, False
     monkeypatch.setattr(cookidoo_service, "ClientSession", Session)
-    monkeypatch.setattr(cookidoo_service, "Cookidoo", Client)
+    monkeypatch.setattr(cookidoo_service, "SectionedCookidoo", Client)
     monkeypatch.setattr(
         cookidoo_service, "get_localization_options", AsyncMock(return_value=[object()])
     )
