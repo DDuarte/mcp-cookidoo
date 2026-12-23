@@ -8,6 +8,10 @@
 - European Portuguese (`pt-PT`): guided-cooking settings written as on cookidoo.pt
   ("7 min/120°C/inversa/vel colher"), and a Portuguese `create_thermomix_recipe` prompt
 
+### Removed
+- The Python server, with its Docker image, Claude Desktop bundle, `upload_custom_recipe_image` and
+  backup. The versions below describe it; the last commit with it is `8a2da72`
+
 ### Fixed
 - `upload_custom_recipe` and `update_custom_recipe` failed with "Update custom recipe failed due
   to request exception", and creating left an empty recipe behind. Cookidoo now refuses a save

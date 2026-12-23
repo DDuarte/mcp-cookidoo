@@ -15,16 +15,15 @@ tobilektri/mcp-cookidoo (MIT)
   Copyright (c) 2025 Alexandre Patelli
   Copyright (c) 2026 Tobias Meindl
   Used: the German Thermomix notation of the cookidoo.de recipe editor (labels, units and
-  number format) in guided.py; the mode limits, device rules and editor-page parser in
-  devices.py; the editor snapshots in tests/fixtures/editor/.
+  number format), the mode limits, the device rules and the editor-page parser, ported to
+  TypeScript in worker/src/recipes.ts; the editor snapshot in worker/test/golden.json.
 
 vitaliemiron/cookidoo-mcp (Apache License 2.0)
   https://github.com/vitaliemiron/cookidoo-mcp
   Copyright (c) Alexandre Patelli and Vitalie Miron
   Licensed under the Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0
-  Used: the custom recipe image upload (Cookidoo signature, Cloudinary upload, recipe
-  update) in recipe_images.py, modified as described in that file's header; and the
-  add-then-remove-with-rollback approach of move_in_meal_plan.
+  Used: the add-then-remove-with-rollback approach of move_in_meal_plan, ported to TypeScript
+  in worker/src/tools.ts.
 
 Projects used for reference only (no code copied)
 -------------------------------------------------
@@ -34,8 +33,4 @@ miaucl/cookidoo-api (MIT)
   https://github.com/miaucl/cookidoo-api
   Copyright (c) 2024 Cyrill Raccaud
   Used: the login flow, endpoint discovery and request formats, ported to TypeScript in
-  worker/src/cookidoo.ts. (The Python server uses the library itself.)
-
-Dependencies
-------------
-- cookidoo-api by miaucl (MIT): https://github.com/miaucl/cookidoo-api
+  worker/src/cookidoo.ts.

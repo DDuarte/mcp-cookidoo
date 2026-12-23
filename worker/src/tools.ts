@@ -1,6 +1,6 @@
 /**
- * The MCP tools. Names, descriptions and input schemas come from the Python server
- * (generated.json); this file holds what each tool does. The answers are worded the same.
+ * The MCP tools. Names, descriptions and input schemas are in generated.json; this file
+ * holds what each tool does.
  */
 import { Validator } from "@cfworker/json-schema";
 import { z } from "zod";

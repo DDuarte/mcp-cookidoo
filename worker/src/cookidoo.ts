@@ -1,7 +1,7 @@
 /**
  * Cookidoo client: login, endpoint discovery and API calls. A port of the parts of
- * cookidoo-api (https://github.com/miaucl/cookidoo-api, MIT, see NOTICE) and cookidoo_service.py that the
- * tools use.
+ * cookidoo-api (https://github.com/miaucl/cookidoo-api, MIT, see NOTICE) that the tools
+ * use.
  */
 import generated from "./generated.json" with { type: "json" };
 import {

@@ -1,7 +1,7 @@
 version: 2
 updates:
-  - package-ecosystem: uv
-    directory: /
+  - package-ecosystem: npm
+    directory: /worker
     schedule:
       interval: weekly
     # Give a new release a week before proposing it (supply-chain attacks
@@ -10,7 +10,7 @@ updates:
     cooldown:
       default-days: 7
     groups:
-      python-minor-patch:
+      npm-minor-patch:
         update-types: [minor, patch]
   - package-ecosystem: github-actions
     directory: /
@@ -21,9 +21,3 @@ updates:
     groups:
       actions-minor-patch:
         update-types: [minor, patch]
-  - package-ecosystem: docker
-    directory: /
-    schedule:
-      interval: weekly
-    cooldown:
-      default-days: 7

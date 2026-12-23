@@ -6,21 +6,21 @@ import {
   type Device, type Step,
 } from "../src/recipes.ts";
 
-test("steps are written and read back like the Python server", () => {
+test("steps are written and read back as in the reference results", () => {
   for (const { language, step, raw, back, lost } of golden.steps) {
     assert.deepEqual(toCookidooStep(step as Step, language), raw);
     assert.deepEqual(readStep(raw), { step: back, lost });
   }
 });
 
-test("device checks give the same errors and warnings as the Python server", () => {
+test("device checks give the same errors and warnings as in the reference results", () => {
   for (const { device, settings, errors, warnings } of golden.checks) {
     const recipe = RecipeSchema.parse({ name: "x", ingredients: ["a"], steps: [{ text: "{settings}", settings: [settings] }] });
     assert.deepEqual(checkSteps(recipe.steps, device as Device), { errors, warnings });
   }
 });
 
-test("Cookidoo pages are parsed like the Python server", () => {
+test("Cookidoo pages are parsed as in the reference results", () => {
   const { note, ...catalog } = parseEditorHtml(golden.editorHtml);
   assert.deepEqual(catalog, golden.catalog);
   assert.throws(() => parseEditorHtml("<html>login</html>"));

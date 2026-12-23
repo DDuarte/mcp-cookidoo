@@ -1,12 +1,9 @@
 # Cookidoo MCP on Cloudflare Workers
 
-The same tools as the Python server, as a remote MCP server on your own Cloudflare account. It
-works in Claude on the web, on the phone and on the desktop, without a computer that stays on.
+A remote MCP server on your own Cloudflare account. It works in Claude on the web, on the phone and on the desktop, without a computer that stays on.
 
 It is written for one person: the Worker holds your Cookidoo login, and whoever signs in with the
 owner password can use your account.
-
-**Not included:** `upload_custom_recipe_image` (it reads a file from your computer) and the backup.
 
 ## Deploy
 
@@ -28,8 +25,8 @@ npx cf workers secrets update COOKIDOO_PASSWORD --worker cookidoo-mcp
 npx cf workers secrets update OWNER_PASSWORD --worker cookidoo-mcp
 ```
 
-If the Cookidoo login is already in the `.env` file of the Python server, `node scripts/set_secrets.mjs`
-copies it, instead of the first two commands.
+If `COOKIDOO_EMAIL` and `COOKIDOO_PASSWORD` are in a `.env` file in the repository's root (git-ignored),
+`node scripts/set_secrets.mjs` copies them, instead of the first two commands.
 
 `OWNER_PASSWORD` is a new password that you make up for this server, at least 16 characters. Let
 your password manager generate it, and don't reuse the Cookidoo one: the sign-in page is on the
@@ -62,8 +59,8 @@ In `cloudflare.config.ts`, under `env`, written as `NAME: bindings.text("value")
 
 ## Free plan
 
-The free plan allows 10 ms of CPU and 50 outgoing requests per call. Measured locally, a normal call
-needs about 3 ms, and the first one after a pause about 5 ms more. If Claude reports error 1102
+The free plan allows 10 ms of CPU and 50 outgoing requests per call. Measured
+after deploying, many calls need 10 to 30 ms, and Cloudflare let them through. If Claude reports error 1102
 ("exceeded resource limits"), check the CPU time under **Metrics**; the paid plan removes the limit.
 Asking for a number of `servings` takes up to three requests per recipe, so do that for at most
 about 10 recipes at a time.
@@ -78,10 +75,7 @@ npm run check     # types
 npm run dev       # local server; put the three secrets in .dev.vars (git-ignored)
 ```
 
-`src/generated.json` (tool descriptions and schemas, prompts, sites) and `test/golden.json`
-(reference results) are written by the Python server. After changing a tool or the Thermomix
-notation there, run this in the repository's root and change `src/` until the tests pass:
-
-```bash
-uv run python worker/scripts/export_from_python.py
-```
+`src/generated.json` holds the tool names, descriptions and input schemas, the prompts and the
+Cookidoo sites. `test/golden.json` holds reference results for the Thermomix notation, the device
+checks and the page parsers. Both were written by the Python server this is a port of, and are now
+edited by hand.

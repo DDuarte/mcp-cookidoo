@@ -1,7 +1,7 @@
 /**
  * Custom recipes: validation, Thermomix rules per device, and conversion of structured steps to
- * and from Cookidoo's annotations. A port of schemas.py, devices.py and guided.py; the results
- * are compared with the Python code in test/recipes.test.ts. Parts derive from
+ * and from Cookidoo's annotations. The results are compared
+ * with test/golden.json in test/recipes.test.ts. Parts derive from
  * tobilektri/mcp-cookidoo (MIT), see NOTICE.
  */
 import { z } from "zod";
