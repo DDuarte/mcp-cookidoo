@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Added
+- `worker/`: a TypeScript version of the server for Cloudflare Workers, with an owner-only OAuth
+  sign-in, for Claude on the web and on the phone
 - European Portuguese (`pt-PT`): guided-cooking settings written as on cookidoo.pt
   ("7 min/120°C/inversa/vel colher"), and a Portuguese `create_thermomix_recipe` prompt
 

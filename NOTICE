@@ -30,6 +30,12 @@ Projects used for reference only (no code copied)
 -------------------------------------------------
 - sisques-labs/cookidoo-mcp (GPL-3.0): feature checklist only.
 
+miaucl/cookidoo-api (MIT)
+  https://github.com/miaucl/cookidoo-api
+  Copyright (c) 2024 Cyrill Raccaud
+  Used: the login flow, endpoint discovery and request formats, ported to TypeScript in
+  worker/src/cookidoo.ts. (The Python server uses the library itself.)
+
 Dependencies
 ------------
 - cookidoo-api by miaucl (MIT): https://github.com/miaucl/cookidoo-api

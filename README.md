@@ -147,6 +147,11 @@ another host name, set a token.
 
 Use `server.py` rather than `fastmcp run … --transport http`, which skips these checks.
 
+### Cloudflare Workers
+
+[`worker/`](worker/README.md) is a TypeScript version of this server for Cloudflare Workers, with its
+own sign-in page. Use it to have the tools in Claude on the web and on the phone.
+
 ### Development
 
 ```bash

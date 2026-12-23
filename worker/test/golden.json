@@ -1,0 +1,7019 @@
+{
+ "steps": [
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 3 min 20 seg/120°C/vel 1. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 200,
+       "temperature": {
+        "value": "120",
+        "unit": "C"
+       },
+       "speed": "1"
+      },
+      "position": {
+       "offset": 28,
+       "length": 24
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 5 seg/inversa/vel 0.5. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 5,
+       "speed": "0.5",
+       "direction": "CCW"
+      },
+      "position": {
+       "offset": 28,
+       "length": 21
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 2 min 5 seg/Varoma/vel colher. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 3725,
+       "temperature": {
+        "value": "varoma"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 33
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 min 5 seg/100°C/vel 10. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 65,
+       "temperature": {
+        "value": "100",
+        "unit": "C"
+       },
+       "speed": "10"
+      },
+      "position": {
+       "offset": 28,
+       "length": 24
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 40 min/vel 4. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 6000,
+       "speed": "4"
+      },
+      "position": {
+       "offset": 28,
+       "length": 16
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Amassar/2 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 120
+      },
+      "position": {
+       "offset": 28,
+       "length": 13
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Amassar/21 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1260
+      },
+      "position": {
+       "offset": 28,
+       "length": 14
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Temperaturas elevadas/10 min/160°C/Suave. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 600,
+       "temperature": {
+        "value": "160",
+        "unit": "C"
+       },
+       "power": "Gentle"
+      },
+      "position": {
+       "offset": 28,
+       "length": 40
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Temperaturas elevadas/1 min 30 seg/140°C/Intenso. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 90,
+       "temperature": {
+        "value": "140",
+        "unit": "C"
+       },
+       "power": "Intense"
+      },
+      "position": {
+       "offset": 28,
+       "length": 48
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Vapor/20 min/na Varoma/vel 1. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1200,
+       "speed": "1",
+       "direction": "CW",
+       "accessory": "Varoma"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Vapor/1 min/em ambos/inversa/vel colher. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "soft",
+       "direction": "CCW",
+       "accessory": "VaromaAndSimmeringBasket"
+      },
+      "position": {
+       "offset": 28,
+       "length": 39
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/0.5 seg. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 0.5
+      },
+      "position": {
+       "offset": 28,
+       "length": 13
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/2 seg/3 x. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 2,
+       "pulseCount": 3
+      },
+      "position": {
+       "offset": 28,
+       "length": 15
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/1 seg/10 x. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1,
+       "pulseCount": 10
+      },
+      "position": {
+       "offset": 28,
+       "length": 16
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Arroz. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {},
+      "position": {
+       "offset": 28,
+       "length": 5
+      },
+      "name": "rice_cooker"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Aquecer/65°C/vel colher. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "65",
+        "unit": "C"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 23
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Aquecer/95°C/vel 3. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "95",
+        "unit": "C"
+       },
+       "speed": "3"
+      },
+      "position": {
+       "offset": 28,
+       "length": 18
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Triturar/1 min/vel 8. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "8"
+      },
+      "position": {
+       "offset": 28,
+       "length": 20
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "pt-PT",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Triturar/5 seg/vel 9. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 5,
+       "speed": "9"
+      },
+      "position": {
+       "offset": 28,
+       "length": 20
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 3 Min. 20 Sek./120°C/Stufe 1. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 200,
+       "temperature": {
+        "value": "120",
+        "unit": "C"
+       },
+       "speed": "1"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 5 Sek./Linkslauf/Stufe 0,5. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 5,
+       "speed": "0.5",
+       "direction": "CCW"
+      },
+      "position": {
+       "offset": 28,
+       "length": 26
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 Std. 2 Min. 5 Sek./Varoma/Sanftrührstufe. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 3725,
+       "temperature": {
+        "value": "varoma"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 42
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 Min. 5 Sek./100°C/Stufe 10. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 65,
+       "temperature": {
+        "value": "100",
+        "unit": "C"
+       },
+       "speed": "10"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 Std. 40 Min./Stufe 4. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 6000,
+       "speed": "4"
+      },
+      "position": {
+       "offset": 28,
+       "length": 22
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Teig kneten/2 Min.. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 120
+      },
+      "position": {
+       "offset": 28,
+       "length": 18
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Teig kneten/21 Min.. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1260
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Anbraten/10 Min./160°C/Leicht. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 600,
+       "temperature": {
+        "value": "160",
+        "unit": "C"
+       },
+       "power": "Gentle"
+      },
+      "position": {
+       "offset": 28,
+       "length": 29
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Anbraten/1 Min. 30 Sek./140°C/Intensiv. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 90,
+       "temperature": {
+        "value": "140",
+        "unit": "C"
+       },
+       "power": "Intense"
+      },
+      "position": {
+       "offset": 28,
+       "length": 38
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Dampfgaren/20 Min./im Varoma/Stufe 1. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1200,
+       "speed": "1",
+       "direction": "CW",
+       "accessory": "Varoma"
+      },
+      "position": {
+       "offset": 28,
+       "length": 36
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Dampfgaren/1 Min./in beidem/Linkslauf/Sanftrührstufe. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "soft",
+       "direction": "CCW",
+       "accessory": "VaromaAndSimmeringBasket"
+      },
+      "position": {
+       "offset": 28,
+       "length": 52
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/0.5 Sek.. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 0.5
+      },
+      "position": {
+       "offset": 28,
+       "length": 14
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/2 Sek./3x. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 2,
+       "pulseCount": 3
+      },
+      "position": {
+       "offset": 28,
+       "length": 15
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/1 Sek./10x. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1,
+       "pulseCount": 10
+      },
+      "position": {
+       "offset": 28,
+       "length": 16
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Reis kochen. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {},
+      "position": {
+       "offset": 28,
+       "length": 11
+      },
+      "name": "rice_cooker"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Erwärmen/65°C/Sanftrührstufe. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "65",
+        "unit": "C"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Erwärmen/95°C/Stufe 3. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "95",
+        "unit": "C"
+       },
+       "speed": "3"
+      },
+      "position": {
+       "offset": 28,
+       "length": 21
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Pürieren/1 Min./Stufe 8. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "8"
+      },
+      "position": {
+       "offset": 28,
+       "length": 23
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "de-DE",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Pürieren/5 Sek./Stufe 9. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 5,
+       "speed": "9"
+      },
+      "position": {
+       "offset": 28,
+       "length": 23
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 3 min 20 sec/120°C/vitesse 1. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 200,
+       "temperature": {
+        "value": "120",
+        "unit": "C"
+       },
+       "speed": "1"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 5 sec/sens inverse/vitesse 0.5. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 5,
+       "speed": "0.5",
+       "direction": "CCW"
+      },
+      "position": {
+       "offset": 28,
+       "length": 30
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 2 min 5 sec/Varoma/vitesse mijotage. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 3725,
+       "temperature": {
+        "value": "varoma"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 39
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 min 5 sec/100°C/vitesse 10. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 65,
+       "temperature": {
+        "value": "100",
+        "unit": "C"
+       },
+       "speed": "10"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 40 min/vitesse 4. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 6000,
+       "speed": "4"
+      },
+      "position": {
+       "offset": 28,
+       "length": 20
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Pétrin/2 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 120
+      },
+      "position": {
+       "offset": 28,
+       "length": 12
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Pétrin/21 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1260
+      },
+      "position": {
+       "offset": 28,
+       "length": 13
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Rissolage/10 min/160°C/doux. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 600,
+       "temperature": {
+        "value": "160",
+        "unit": "C"
+       },
+       "power": "Gentle"
+      },
+      "position": {
+       "offset": 28,
+       "length": 27
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Rissolage/1 min 30 sec/140°C/intense. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 90,
+       "temperature": {
+        "value": "140",
+        "unit": "C"
+       },
+       "power": "Intense"
+      },
+      "position": {
+       "offset": 28,
+       "length": 36
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Cuisson vapeur/20 min/Varoma/vitesse 1. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1200,
+       "speed": "1",
+       "direction": "CW",
+       "accessory": "Varoma"
+      },
+      "position": {
+       "offset": 28,
+       "length": 38
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Cuisson vapeur/1 min/Varoma et panier cuisson/sens inverse/vitesse mijotage. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "soft",
+       "direction": "CCW",
+       "accessory": "VaromaAndSimmeringBasket"
+      },
+      "position": {
+       "offset": 28,
+       "length": 75
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/0.5 sec. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 0.5
+      },
+      "position": {
+       "offset": 28,
+       "length": 13
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/2 sec/3 fois. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 2,
+       "pulseCount": 3
+      },
+      "position": {
+       "offset": 28,
+       "length": 18
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/1 sec/10 fois. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1,
+       "pulseCount": 10
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Rice cooker. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {},
+      "position": {
+       "offset": 28,
+       "length": 11
+      },
+      "name": "rice_cooker"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Réchauffage/65°C/vitesse mijotage. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "65",
+        "unit": "C"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 33
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Réchauffage/95°C/vitesse 3. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "95",
+        "unit": "C"
+       },
+       "speed": "3"
+      },
+      "position": {
+       "offset": 28,
+       "length": 26
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Mixage/1 min/vitesse 8. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "8"
+      },
+      "position": {
+       "offset": 28,
+       "length": 22
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "fr-FR",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Mixage/5 sec/vitesse 9. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 5,
+       "speed": "9"
+      },
+      "position": {
+       "offset": 28,
+       "length": 22
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 3 min 20 sec/120°C/speed 1. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 200,
+       "temperature": {
+        "value": "120",
+        "unit": "C"
+       },
+       "speed": "1"
+      },
+      "position": {
+       "offset": 28,
+       "length": 26
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 5 sec/reverse/speed 0.5. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 5,
+       "speed": "0.5",
+       "direction": "CCW"
+      },
+      "position": {
+       "offset": 28,
+       "length": 23
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 2 min 5 sec/Varoma/stirring speed. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 3725,
+       "temperature": {
+        "value": "varoma"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 37
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 min 5 sec/100°C/speed 10. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 65,
+       "temperature": {
+        "value": "100",
+        "unit": "C"
+       },
+       "speed": "10"
+      },
+      "position": {
+       "offset": 28,
+       "length": 26
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 40 min/speed 4. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 6000,
+       "speed": "4"
+      },
+      "position": {
+       "offset": 28,
+       "length": 18
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Dough mode/2 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 120
+      },
+      "position": {
+       "offset": 28,
+       "length": 16
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Dough mode/21 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1260
+      },
+      "position": {
+       "offset": 28,
+       "length": 17
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Browning/10 min/160°C/gentle. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 600,
+       "temperature": {
+        "value": "160",
+        "unit": "C"
+       },
+       "power": "Gentle"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Browning/1 min 30 sec/140°C/intense. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 90,
+       "temperature": {
+        "value": "140",
+        "unit": "C"
+       },
+       "power": "Intense"
+      },
+      "position": {
+       "offset": 28,
+       "length": 35
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Steaming/20 min/Varoma/speed 1. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1200,
+       "speed": "1",
+       "direction": "CW",
+       "accessory": "Varoma"
+      },
+      "position": {
+       "offset": 28,
+       "length": 30
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Steaming/1 min/Varoma and simmering basket/reverse/stirring speed. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "soft",
+       "direction": "CCW",
+       "accessory": "VaromaAndSimmeringBasket"
+      },
+      "position": {
+       "offset": 28,
+       "length": 65
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/0.5 sec. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 0.5
+      },
+      "position": {
+       "offset": 28,
+       "length": 13
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/2 sec/3 times. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 2,
+       "pulseCount": 3
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/1 sec/10 times. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1,
+       "pulseCount": 10
+      },
+      "position": {
+       "offset": 28,
+       "length": 20
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Rice cooker. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {},
+      "position": {
+       "offset": 28,
+       "length": 11
+      },
+      "name": "rice_cooker"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Warm up/65°C/stirring speed. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "65",
+        "unit": "C"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 27
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Warm up/95°C/speed 3. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "95",
+        "unit": "C"
+       },
+       "speed": "3"
+      },
+      "position": {
+       "offset": 28,
+       "length": 20
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Blend/1 min/speed 8. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "8"
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "en-GB",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Blend/5 sec/speed 9. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 5,
+       "speed": "9"
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 3 min 20 sec/120°C/speed 1. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 200,
+       "temperature": {
+        "value": "120",
+        "unit": "C"
+       },
+       "speed": "1"
+      },
+      "position": {
+       "offset": 28,
+       "length": 26
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 200,
+      "temperature": "120",
+      "speed": "1",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 5 sec/reverse/speed 0.5. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 5,
+       "speed": "0.5",
+       "direction": "CCW"
+      },
+      "position": {
+       "offset": 28,
+       "length": 23
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 5,
+      "temperature": null,
+      "speed": "0.5",
+      "reverse": true
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 2 min 5 sec/Varoma/stirring speed. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 3725,
+       "temperature": {
+        "value": "varoma"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 37
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 3725,
+      "temperature": "varoma",
+      "speed": "soft",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 min 5 sec/100°C/speed 10. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 65,
+       "temperature": {
+        "value": "100",
+        "unit": "C"
+       },
+       "speed": "10"
+      },
+      "position": {
+       "offset": 28,
+       "length": 26
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 65,
+      "temperature": "100",
+      "speed": "10",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue 1 h 40 min/speed 4. Sirva.",
+    "annotations": [
+     {
+      "type": "TTS",
+      "data": {
+       "time": 6000,
+       "speed": "4"
+      },
+      "position": {
+       "offset": 28,
+       "length": 18
+      }
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "manual",
+      "time": 6000,
+      "temperature": null,
+      "speed": "4",
+      "reverse": false
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Dough mode/2 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 120
+      },
+      "position": {
+       "offset": 28,
+       "length": 16
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 120
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Dough mode/21 min. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1260
+      },
+      "position": {
+       "offset": 28,
+       "length": 17
+      },
+      "name": "dough"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "dough",
+      "time": 1260
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Browning/10 min/160°C/gentle. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 600,
+       "temperature": {
+        "value": "160",
+        "unit": "C"
+       },
+       "power": "Gentle"
+      },
+      "position": {
+       "offset": 28,
+       "length": 28
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 600,
+      "temperature": "160",
+      "power": "gentle"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Browning/1 min 30 sec/140°C/intense. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 90,
+       "temperature": {
+        "value": "140",
+        "unit": "C"
+       },
+       "power": "Intense"
+      },
+      "position": {
+       "offset": 28,
+       "length": 35
+      },
+      "name": "browning"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "browning",
+      "time": 90,
+      "temperature": "140",
+      "power": "intense"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Steaming/20 min/Varoma/speed 1. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1200,
+       "speed": "1",
+       "direction": "CW",
+       "accessory": "Varoma"
+      },
+      "position": {
+       "offset": 28,
+       "length": 30
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 1200,
+      "speed": "1",
+      "reverse": false,
+      "accessory": "varoma"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Steaming/1 min/Varoma and simmering basket/reverse/stirring speed. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "soft",
+       "direction": "CCW",
+       "accessory": "VaromaAndSimmeringBasket"
+      },
+      "position": {
+       "offset": 28,
+       "length": 65
+      },
+      "name": "steaming"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "steaming",
+      "time": 60,
+      "speed": "soft",
+      "reverse": true,
+      "accessory": "varoma_and_simmering_basket"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/0.5 sec. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 0.5
+      },
+      "position": {
+       "offset": 28,
+       "length": 13
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 0.5,
+      "pulses": 1
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/2 sec/3 times. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 2,
+       "pulseCount": 3
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 2,
+      "pulses": 3
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Turbo/1 sec/10 times. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 1,
+       "pulseCount": 10
+      },
+      "position": {
+       "offset": 28,
+       "length": 20
+      },
+      "name": "turbo"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "turbo",
+      "time": 1,
+      "pulses": 10
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Rice cooker. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {},
+      "position": {
+       "offset": 28,
+       "length": 11
+      },
+      "name": "rice_cooker"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "rice_cooker"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Warm up/65°C/stirring speed. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "65",
+        "unit": "C"
+       },
+       "speed": "soft"
+      },
+      "position": {
+       "offset": 28,
+       "length": 27
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "65",
+      "speed": "soft"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Warm up/95°C/speed 3. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "temperature": {
+        "value": "95",
+        "unit": "C"
+       },
+       "speed": "3"
+      },
+      "position": {
+       "offset": 28,
+       "length": 20
+      },
+      "name": "warm_up"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "warm_up",
+      "temperature": "95",
+      "speed": "3"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Blend/1 min/speed 8. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 60,
+       "speed": "8"
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 60,
+      "speed": "8"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  },
+  {
+   "language": "es-ES",
+   "step": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "raw": {
+    "type": "STEP",
+    "text": "🍲 Junte a cebola e refogue Blend/5 sec/speed 9. Sirva.",
+    "annotations": [
+     {
+      "type": "MODE",
+      "data": {
+       "time": 5,
+       "speed": "9"
+      },
+      "position": {
+       "offset": 28,
+       "length": 19
+      },
+      "name": "blend"
+     },
+     {
+      "type": "INGREDIENT",
+      "data": {
+       "description": "1 cebola 🧅"
+      },
+      "position": {
+       "offset": 9,
+       "length": 8
+      }
+     }
+    ]
+   },
+   "back": {
+    "text": "🍲 Junte a cebola e refogue {settings}. Sirva.",
+    "settings": [
+     {
+      "mode": "blend",
+      "time": 5,
+      "speed": "9"
+     }
+    ],
+    "ingredients": [
+     {
+      "text": "a cebola",
+      "ingredient": "1 cebola 🧅"
+     }
+    ]
+   },
+   "lost": 0
+  }
+ ],
+ "checks": [
+  {
+   "device": "TM5",
+   "settings": {
+    "time": 200,
+    "temperature": "120",
+    "speed": "1"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "time": 5,
+    "speed": "0.5",
+    "reverse": true
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "time": 3725,
+    "temperature": "varoma",
+    "speed": "soft"
+   },
+   "errors": [
+    "Step 1 (manual): \"varoma\" as a temperature is only available on the TM6"
+   ],
+   "warnings": [
+    "Step 1 (manual): 62 min 5 s is not on the editor's time grid (up to 5 min in 10 s steps, up to 20 min in 30 s steps, then whole minutes)"
+   ]
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "time": 65,
+    "speed": "10",
+    "temperature": "100"
+   },
+   "errors": [
+    "Step 1 (manual): with a temperature, speed must be at most 6"
+   ],
+   "warnings": [
+    "Step 1 (manual): 1 min 5 s is not on the editor's time grid (up to 5 min in 10 s steps, up to 20 min in 30 s steps, then whole minutes)"
+   ]
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "time": 6000,
+    "speed": "4"
+   },
+   "errors": [
+    "Step 1 (manual): time must be at most 99 min"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "dough",
+    "time": 120
+   },
+   "errors": [
+    "Step 1 (dough): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "dough",
+    "time": 1260
+   },
+   "errors": [
+    "Step 1 (dough): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "browning",
+    "time": 600,
+    "temperature": "160",
+    "power": "gentle"
+   },
+   "errors": [
+    "Step 1 (browning): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "browning",
+    "time": 90,
+    "temperature": "140",
+    "power": "intense"
+   },
+   "errors": [
+    "Step 1 (browning): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "steaming",
+    "time": 1200,
+    "speed": "1",
+    "accessory": "varoma"
+   },
+   "errors": [
+    "Step 1 (steaming): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "steaming",
+    "time": 60,
+    "speed": "soft",
+    "reverse": true,
+    "accessory": "varoma_and_simmering_basket"
+   },
+   "errors": [
+    "Step 1 (steaming): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "turbo",
+    "time": 0.5
+   },
+   "errors": [
+    "Step 1 (turbo): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "turbo",
+    "time": 2,
+    "pulses": 3
+   },
+   "errors": [
+    "Step 1 (turbo): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "turbo",
+    "time": 1,
+    "pulses": 10
+   },
+   "errors": [
+    "Step 1 (turbo): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "rice_cooker"
+   },
+   "errors": [
+    "Step 1 (rice_cooker): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "warm_up",
+    "temperature": "65",
+    "speed": "soft"
+   },
+   "errors": [
+    "Step 1 (warm_up): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "warm_up",
+    "temperature": "95",
+    "speed": "3"
+   },
+   "errors": [
+    "Step 1 (warm_up): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "blend",
+    "time": 60,
+    "speed": "8"
+   },
+   "errors": [
+    "Step 1 (blend): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM5",
+   "settings": {
+    "mode": "blend",
+    "time": 5,
+    "speed": "9"
+   },
+   "errors": [
+    "Step 1 (blend): the TM5 supports manual settings only (time, temperature, speed)"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "time": 200,
+    "temperature": "120",
+    "speed": "1"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "time": 5,
+    "speed": "0.5",
+    "reverse": true
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "time": 3725,
+    "temperature": "varoma",
+    "speed": "soft"
+   },
+   "errors": [],
+   "warnings": [
+    "Step 1 (manual): 62 min 5 s is not on the editor's time grid (up to 5 min in 10 s steps, up to 20 min in 30 s steps, then whole minutes)"
+   ]
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "time": 65,
+    "speed": "10",
+    "temperature": "100"
+   },
+   "errors": [
+    "Step 1 (manual): with a temperature, speed must be at most 6"
+   ],
+   "warnings": [
+    "Step 1 (manual): 1 min 5 s is not on the editor's time grid (up to 5 min in 10 s steps, up to 20 min in 30 s steps, then whole minutes)"
+   ]
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "time": 6000,
+    "speed": "4"
+   },
+   "errors": [
+    "Step 1 (manual): time must be at most 99 min"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "dough",
+    "time": 120
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "dough",
+    "time": 1260
+   },
+   "errors": [
+    "Step 1 (dough): time must be between 1 s and 20 min"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "browning",
+    "time": 600,
+    "temperature": "160",
+    "power": "gentle"
+   },
+   "errors": [
+    "Step 1 (browning): \"browning\" is not available on the TM6 (only on the TM7); modes for the TM6: \"dough\", \"turbo\", \"rice_cooker\", \"warm_up\", \"blend\""
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "browning",
+    "time": 90,
+    "temperature": "140",
+    "power": "intense"
+   },
+   "errors": [
+    "Step 1 (browning): \"browning\" is not available on the TM6 (only on the TM7); modes for the TM6: \"dough\", \"turbo\", \"rice_cooker\", \"warm_up\", \"blend\""
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "steaming",
+    "time": 1200,
+    "speed": "1",
+    "accessory": "varoma"
+   },
+   "errors": [
+    "Step 1 (steaming): \"steaming\" is not available on the TM6 (only on the TM7); modes for the TM6: \"dough\", \"turbo\", \"rice_cooker\", \"warm_up\", \"blend\""
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "steaming",
+    "time": 60,
+    "speed": "soft",
+    "reverse": true,
+    "accessory": "varoma_and_simmering_basket"
+   },
+   "errors": [
+    "Step 1 (steaming): \"steaming\" is not available on the TM6 (only on the TM7); modes for the TM6: \"dough\", \"turbo\", \"rice_cooker\", \"warm_up\", \"blend\""
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "turbo",
+    "time": 0.5
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "turbo",
+    "time": 2,
+    "pulses": 3
+   },
+   "errors": [
+    "Step 1 (turbo): turbo pulses are only available on the TM7; use 1 pulse"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "turbo",
+    "time": 1,
+    "pulses": 10
+   },
+   "errors": [
+    "Step 1 (turbo): turbo pulses are only available on the TM7; use 1 pulse"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "rice_cooker"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "warm_up",
+    "temperature": "65",
+    "speed": "soft"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "warm_up",
+    "temperature": "95",
+    "speed": "3"
+   },
+   "errors": [
+    "Step 1 (warm_up): speed must be one of \"soft\", \"1\", \"2\"",
+    "Step 1 (warm_up): temperature must be one of \"37\", \"40\", \"45\", \"50\", \"55\", \"60\", \"65\", \"70\", \"75\", \"80\", \"85\", \"90\""
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "blend",
+    "time": 60,
+    "speed": "8"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM6",
+   "settings": {
+    "mode": "blend",
+    "time": 5,
+    "speed": "9"
+   },
+   "errors": [
+    "Step 1 (blend): time must be between 10 s and 5 min",
+    "Step 1 (blend): speed must be one of \"6\", \"6.5\", \"7\", \"7.5\", \"8\""
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "time": 200,
+    "temperature": "120",
+    "speed": "1"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "time": 5,
+    "speed": "0.5",
+    "reverse": true
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "time": 3725,
+    "temperature": "varoma",
+    "speed": "soft"
+   },
+   "errors": [
+    "Step 1 (manual): \"varoma\" as a temperature is only available on the TM6 (use mode \"steaming\")"
+   ],
+   "warnings": [
+    "Step 1 (manual): 62 min 5 s is not on the editor's time grid (up to 5 min in 10 s steps, up to 20 min in 30 s steps, then whole minutes)"
+   ]
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "time": 65,
+    "speed": "10",
+    "temperature": "100"
+   },
+   "errors": [
+    "Step 1 (manual): with a temperature, speed must be at most 6"
+   ],
+   "warnings": [
+    "Step 1 (manual): 1 min 5 s is not on the editor's time grid (up to 5 min in 10 s steps, up to 20 min in 30 s steps, then whole minutes)"
+   ]
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "time": 6000,
+    "speed": "4"
+   },
+   "errors": [
+    "Step 1 (manual): time must be at most 99 min"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "dough",
+    "time": 120
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "dough",
+    "time": 1260
+   },
+   "errors": [
+    "Step 1 (dough): time must be between 1 s and 20 min"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "browning",
+    "time": 600,
+    "temperature": "160",
+    "power": "gentle"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "browning",
+    "time": 90,
+    "temperature": "140",
+    "power": "intense"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "steaming",
+    "time": 1200,
+    "speed": "1",
+    "accessory": "varoma"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "steaming",
+    "time": 60,
+    "speed": "soft",
+    "reverse": true,
+    "accessory": "varoma_and_simmering_basket"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "turbo",
+    "time": 0.5
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "turbo",
+    "time": 2,
+    "pulses": 3
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "turbo",
+    "time": 1,
+    "pulses": 10
+   },
+   "errors": [
+    "Step 1 (turbo): pulses must be between 1 and 9"
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "rice_cooker"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "warm_up",
+    "temperature": "65",
+    "speed": "soft"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "warm_up",
+    "temperature": "95",
+    "speed": "3"
+   },
+   "errors": [
+    "Step 1 (warm_up): speed must be one of \"soft\", \"1\", \"2\"",
+    "Step 1 (warm_up): temperature must be one of \"37\", \"40\", \"45\", \"50\", \"55\", \"60\", \"65\", \"70\", \"75\", \"80\", \"85\", \"90\""
+   ],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "blend",
+    "time": 60,
+    "speed": "8"
+   },
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "device": "TM7",
+   "settings": {
+    "mode": "blend",
+    "time": 5,
+    "speed": "9"
+   },
+   "errors": [
+    "Step 1 (blend): time must be between 10 s and 5 min",
+    "Step 1 (blend): speed must be one of \"6\", \"6.5\", \"7\", \"7.5\", \"8\""
+   ],
+   "warnings": []
+  }
+ ],
+ "editorHtml": "<cr-tts-mode><input type=\"radio\" id=\"m1\" value=\"turbo\"><label for=\"m1\">x</label><input value=\"steaming\" id=\"m2\" type=\"radio\"/><label tm7-mode for=\"m2\">y</label><input type=\"radio\" id=\"m3\" value=\"unknown\"></cr-tts-mode><cr-tts-speed><input type=\"radio\" value=\"soft\"><input type=\"radio\" value=\"1\"></cr-tts-speed><cr-tts-time><input type=\"radio\" value=\"0.5\"><input type=\"radio\" value=\"2\"></cr-tts-time>",
+ "catalog": {
+  "modes": [
+   "steaming",
+   "turbo"
+  ],
+  "tm7Only": [
+   "steaming"
+  ],
+  "speeds": [
+   "soft",
+   "1"
+  ],
+  "temperatures": [
+   "37",
+   "40",
+   "45",
+   "50",
+   "55",
+   "60",
+   "65",
+   "70",
+   "75",
+   "80",
+   "85",
+   "90",
+   "95",
+   "98",
+   "100",
+   "105",
+   "110",
+   "115",
+   "120",
+   "140",
+   "145",
+   "150",
+   "155",
+   "160",
+   "varoma"
+  ],
+  "turboTimes": [
+   0.5,
+   2
+  ],
+  "pulseCounts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "servingsHtml": "<div id=\"serving-size-section\"><core-toggle-button><a href=\"/recipes/recipe/pt-PT/r764669\"><span class=\"core-toggle-button__content\">2</span></a><a class=\"core-toggle-button__item--checked\"><span class=\"core-toggle-button__content\"> 4 </span></a></core-toggle-button></div><button serving-size-translation=\"6 porções\" class=\"cr-scale-recipe__scaling-button\"><button serving-size-translation=\"2 porções\" class=\"cr-scale-recipe__scaling-button\">",
+ "variants": {
+  "2": "r764669",
+  "4": "r1"
+ },
+ "scalable": [
+  2,
+  6
+ ]
+}
