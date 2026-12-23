@@ -38,6 +38,7 @@ FILES = [
     "prompt.md",
     "prompt_FR.md",
     "prompt_DE.md",
+    "prompt_PT.md",
 ]
 
 

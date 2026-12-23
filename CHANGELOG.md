@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+- European Portuguese (`pt-PT`): guided-cooking settings written as on cookidoo.pt
+  ("7 min/120°C/inversa/vel colher"), and a Portuguese `create_thermomix_recipe` prompt
+
 ### Fixed
 - `upload_custom_recipe` and `update_custom_recipe` failed with "Update custom recipe failed due
   to request exception", and creating left an empty recipe behind. Cookidoo now refuses a save

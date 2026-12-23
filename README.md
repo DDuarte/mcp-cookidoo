@@ -18,7 +18,7 @@ An MCP (Model Context Protocol) server for interacting with the Thermomix Cookid
 - **Collections**: List, follow and create collections, add and remove their recipes
 - **Account**: Subscription and linked Thermomix devices
 - **Guided Cooking**: Steps can carry Thermomix settings (time, temperature, speed, reverse), preset on the machine
-- **Guided Prompt**: `create_thermomix_recipe` walks the assistant through writing a proper Thermomix recipe (EN / FR / DE)
+- **Guided Prompt**: `create_thermomix_recipe` walks the assistant through writing a proper Thermomix recipe (EN / FR / DE / PT)
 
 ## Setup
 
@@ -205,7 +205,7 @@ safety layer on top of your client's approval prompt.
 A step is either plain text, or an object with Thermomix settings preset in guided cooking
 and/or ingredient links. The text holds one `{settings}` placeholder per setting, replaced
 by the setting written out in the account's language (`COOKIDOO_LANGUAGE`): French,
-English and German are supported, other languages are written in English. The settings preset
+English, German and European Portuguese are supported, other languages are written in English. The settings preset
 on the Thermomix are the same in every language.
 
 ```json

@@ -340,3 +340,32 @@ def test_german_round_trip_keeps_settings_and_links():
     )
     sent = Cookidoo._process_recipe_steps([instruction], ["1 Zwiebel, halbiert"])[0]
     assert from_raw(sent) == original
+
+
+@pytest.mark.parametrize("language", ["pt-PT", "pt"])
+@pytest.mark.parametrize(
+    ("settings", "portuguese"),
+    [
+        ({"time": 200, "temperature": "120", "speed": "1"}, "3 min 20 seg/120°C/vel 1"),
+        (
+            {"time": 420, "temperature": "120", "speed": "soft", "reverse": True},
+            "7 min/120°C/inversa/vel colher",
+        ),
+        ({"time": 10, "speed": "0.5"}, "10 seg/vel 0.5"),
+        ({"mode": "dough", "time": 120}, "Amassar/2 min"),
+        (
+            {"mode": "browning", "time": 240, "temperature": "160", "power": "intense"},
+            "Temperaturas elevadas/4 min/160°C/Intenso",
+        ),
+        (
+            {"mode": "steaming", "time": 1200, "speed": "1", "accessory": "simmering_basket"},
+            "Vapor/20 min/no cesto/vel 1",
+        ),
+        ({"mode": "turbo", "time": 0.5, "pulses": 3}, "Turbo/0.5 seg/3 x"),
+        ({"mode": "rice_cooker"}, "Arroz"),
+        ({"mode": "warm_up", "temperature": "65", "speed": "1"}, "Aquecer/65°C/vel 1"),
+        ({"mode": "blend", "time": 60, "speed": "8"}, "Triturar/1 min/vel 8"),
+    ],
+)
+def test_render_portuguese(settings, portuguese, language):
+    assert render(step("{settings}", settings).settings[0], language) == portuguese

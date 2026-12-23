@@ -58,7 +58,7 @@
     "language": {
       "type": "string",
       "title": "Cookidoo language",
-      "description": "Language of your Cookidoo site, e.g. de-CH, de-DE, fr-FR, en-GB. Thermomix settings are written in it (German, French, English).",
+      "description": "Language of your Cookidoo site, e.g. de-CH, de-DE, fr-FR, en-GB. Thermomix settings are written in it (German, French, English, Portuguese).",
       "default": "fr-FR",
       "required": false
     },

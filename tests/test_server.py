@@ -319,6 +319,7 @@ async def test_service_sends_settings_in_account_language(monkeypatch):
         ("fr-FR", "Consignes de Rédaction"),
         ("de", "Schreibrichtlinien"),
         ("de-AT", "Schreibrichtlinien"),
+        ("pt-PT", "Orientações de Escrita"),
         ("it", "Interaction Process"),
     ],
 )

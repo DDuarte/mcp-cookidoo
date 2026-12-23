@@ -94,6 +94,28 @@ _WORDS = {
         "sec": "Sek.",
         "decimal_speed": ",",
     },
+    # European Portuguese, in the notation of the cookidoo.pt recipe editor (2026-12-23):
+    # "3 min 20 seg/120°C/vel 1". The editor shows reverse and the stirring speed as symbols;
+    # their names are those of the Bimby manual ("função inversa", "velocidade colher")
+    "pt": {
+        "speed": "vel",
+        "soft": "vel colher",
+        "reverse": "inversa",
+        "dough": "Amassar",
+        "browning": "Temperaturas elevadas",
+        "gentle": "Suave",
+        "intense": "Intenso",
+        "steaming": "Vapor",
+        "varoma": "na Varoma",
+        "simmering_basket": "no cesto",
+        "varoma_and_simmering_basket": "em ambos",
+        "turbo": "Turbo",
+        "pulses": "{n} x",
+        "rice_cooker": "Arroz",
+        "warm_up": "Aquecer",
+        "blend": "Triturar",
+        "sec": "seg",
+    },
 }
 _ACCESSORIES = {
     "varoma": "Varoma",
