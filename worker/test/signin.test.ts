@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { after, before, test } from "node:test";
 import { unstable_startWorker } from "wrangler";
+import config from "../cloudflare.config.ts";
 
 const PASSWORD = "correct horse battery";
 const CALLBACK = "https://claude.ai/api/mcp/auth_callback";
@@ -10,9 +11,22 @@ let worker: Awaited<ReturnType<typeof unstable_startWorker>>;
 let origin: string;
 
 before(async () => {
+  const settings = config.worker;
+  const { env } = settings;
+  const text = Object.fromEntries(
+    Object.entries(env).flatMap(([name, b]) => (b.type === "text" ? [[name, { type: "plain_text" as const, value: b.value }]] : [])),
+  );
   worker = await unstable_startWorker({
-    config: "wrangler.jsonc",
-    bindings: { OWNER_PASSWORD: { type: "plain_text", value: PASSWORD } },
+    name: settings.name,
+    entrypoint: settings.entrypoint,
+    compatibilityDate: settings.compatibilityDate,
+    compatibilityFlags: [...settings.compatibilityFlags],
+    bindings: {
+      ...text,
+      OAUTH_KV: { type: "kv_namespace", id: "test" },
+      SIGN_IN_LIMIT: { type: "ratelimit", namespace_id: env.SIGN_IN_LIMIT.namespace, simple: env.SIGN_IN_LIMIT.simple },
+      OWNER_PASSWORD: { type: "plain_text", value: PASSWORD },
+    },
     dev: { persist: false, server: { port: 0 }, inspector: false, logLevel: "error" },
   });
   await worker.ready;

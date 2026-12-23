@@ -10,21 +10,22 @@ owner password can use your account.
 
 ## Deploy
 
-You need a free Cloudflare account and Node.js 22.19 or newer. In this folder:
+You need a free Cloudflare account and Node.js 22.19 or newer. The commands use
+[`cf`](https://developers.cloudflare.com/cf/), Cloudflare's command-line tool. In this folder:
 
 ```bash
 npm ci
-npx wrangler login
-npx wrangler deploy
+npx cf auth login
+npx cf deploy
 ```
 
 The deploy prints the Worker's address, like `https://cookidoo-mcp.<name>.workers.dev`. Then set the
-three secrets. Each command asks for the value; it is stored encrypted and is not shown again:
+three secrets. Choose the type "secret text" when asked. The value is hidden as you type and stored encrypted:
 
 ```bash
-npx wrangler secret put COOKIDOO_EMAIL
-npx wrangler secret put COOKIDOO_PASSWORD
-npx wrangler secret put OWNER_PASSWORD
+npx cf workers secrets update COOKIDOO_EMAIL --worker cookidoo-mcp
+npx cf workers secrets update COOKIDOO_PASSWORD --worker cookidoo-mcp
+npx cf workers secrets update OWNER_PASSWORD --worker cookidoo-mcp
 ```
 
 `OWNER_PASSWORD` is a new password that you make up for this server, at least 16 characters. Let
@@ -36,7 +37,7 @@ at the end. Claude opens the sign-in page: enter the owner password and choose *
 
 ## Settings
 
-In `wrangler.jsonc`, under `vars`; deploy again after a change.
+In `cloudflare.config.ts`, under `env`, written as `NAME: bindings.text("value")`. Deploy again after a change.
 
 | Variable | Set to | Description |
 | --- | --- | --- |
