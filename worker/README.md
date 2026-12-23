@@ -28,6 +28,9 @@ npx cf workers secrets update COOKIDOO_PASSWORD --worker cookidoo-mcp
 npx cf workers secrets update OWNER_PASSWORD --worker cookidoo-mcp
 ```
 
+If the Cookidoo login is already in the `.env` file of the Python server, `node scripts/set_secrets.mjs`
+copies it, instead of the first two commands.
+
 `OWNER_PASSWORD` is a new password that you make up for this server, at least 16 characters. Let
 your password manager generate it, and don't reuse the Cookidoo one: the sign-in page is on the
 public internet. Until it is set, nobody can sign in.
